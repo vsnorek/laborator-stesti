@@ -13,7 +13,7 @@
 		"seed": "emdash seed"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^14.1.1",
+		"@astrojs/cloudflare": "^15.0.0",
 		"@astrojs/react": "^7.0.0",
 		"@emdash-cms/cloudflare": "1.8.0",
 		"@emdash-cms/plugin-forms": "^0.2.2",
