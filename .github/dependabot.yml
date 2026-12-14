@@ -29,3 +29,9 @@ updates:
         patterns:
           - "wrangler"
           - "@cloudflare/*"
+    # Major Astro upgrades are done by hand once EmDash supports them
+    ignore:
+      - dependency-name: "astro"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@astrojs/*"
+        update-types: ["version-update:semver-major"]
